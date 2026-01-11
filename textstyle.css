@@ -1,0 +1,26 @@
+/* * {
+  color: blueviolet;
+  text-align: justify;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-style: italic;
+} */
+
+header {
+  color: blueviolet;
+  text-align: justify;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-style: italic;
+}
+p {
+  color: rgb(165, 185, 38);
+  text-align: justify;
+  font-family: "Times New Roman", Times, serif;
+  font-style: initial;
+}
+ul {
+  color: rgb(206, 115, 18);
+  text-align: justify;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

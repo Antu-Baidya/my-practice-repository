@@ -1,0 +1,24 @@
+body {
+  background-color: rgb(8, 148, 73);
+}
+* {
+  font-weight: 800;
+}
+#header {
+  display: inline;
+  font-size: xx-large;
+  font-style: initial;
+  background-color: chocolate;
+  color: blue;
+}
+.paragraph {
+  color: rgb(147, 23, 166);
+  /* background-color: rgb(181, 209, 209); */
+}
+.paragraph-2 {
+  color: rgb(160, 8, 8);
+  /* background-color: rgb(145, 141, 137); */
+}
+.container {
+  background-color: rgb(93, 199, 199);
+}
