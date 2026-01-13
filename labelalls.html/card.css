@@ -1,0 +1,30 @@
+body {
+  /* background-color: gray; */
+  text-align: center;
+}
+.card-container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+.card {
+  text-align: left;
+  border: 1px solid rgb(119, 212, 12);
+  width: 250px;
+  box-shadow: 10px 10px 10px black;
+  padding: 10px;
+  border-radius: 10px;
+}
+.card:hover {
+  background-color: aquamarine;
+}
+.card img {
+  width: 240px;
+  height: 240px;
+}
+.card button {
+  font-size: 1.25em;
+  background-color: aqua;
+  border-radius: 8px;
+  padding: 10px;
+}

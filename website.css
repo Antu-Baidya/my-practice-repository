@@ -1,0 +1,81 @@
+body {
+  background-color: gray;
+  background-image: url(images/riversunset.jpg.jpg);
+  background-repeat: no-repeat;
+  /* background-size: contain; */
+  background-size: cover;
+}
+header {
+  font-size: xx-large;
+  color: rgb(235, 19, 19);
+  background-color: rgb(63, 18, 195);
+  text-align: center;
+}
+hr {
+  border: 2px dashed rgb(182, 30, 126);
+}
+button {
+  background-color: gray;
+  padding: 10px;
+  margin-bottom: 10px;
+  color: rgb(143, 22, 84);
+  background-color: darkcyan;
+  border-radius: 10px;
+  border-color: rgb(96, 81, 240);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+button:hover {
+  background-color: blue;
+  color: aqua;
+}
+.nav-style {
+  display: flex;
+  justify-content: space-around;
+}
+nav {
+  display: inline;
+  background-color: red;
+}
+nav li {
+  border-radius: 10px;
+  /* padding: 10px; */
+  text-align: center;
+  list-style: none;
+  padding: 20px;
+}
+nav li a {
+  color: rgb(250, 250, 255);
+  border-radius: 10px;
+  text-decoration: none;
+}
+nav li:hover {
+  background-color: blue;
+  text-decoration: underline;
+}
+section {
+  border: 2px solid green;
+  border-radius: 10px;
+}
+.video-container {
+  display: flex;
+}
+video {
+  margin: 5px;
+}
+.section-head {
+  color: brown;
+}
+main p {
+  color: blue;
+}
+main button {
+  background-color: white;
+  /* display: inline; */
+}
+footer {
+  color: red;
+  text-align: center;
+}
+.scroll-button {
+  text-align: center;
+}

@@ -26,6 +26,11 @@ header {
   padding: 15px;
   margin: 10px;
 }
+.my-block {
+  background-color: aqua;
+  border-radius: 10px;
+  display: none;
+}
 .thired-section {
   background-color: rgb(64, 77, 46);
   border-radius: 10px;
@@ -34,4 +39,19 @@ header {
 }
 h2 {
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+ul li {
+  display: inline-block;
+}
+button {
+  border-radius: 10px;
+}
+.first-button {
+  background-color: skyblue;
+}
+.scound-button {
+  background-color: aquamarine;
+}
+.thired-button {
+  background-color: brown;
 }
